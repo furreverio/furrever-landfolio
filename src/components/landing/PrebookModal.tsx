@@ -246,7 +246,7 @@ export function PrebookModal({
             <DialogHeader>
               <DialogTitle className="font-display text-2xl">Be a founding pet parent</DialogTitle>
               <DialogDescription>
-                Launch price under ₹7,000. One quick form - fully refundable.
+                One quick form - fully refundable.
               </DialogDescription>
             </DialogHeader>
 

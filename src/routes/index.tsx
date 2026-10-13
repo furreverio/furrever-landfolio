@@ -134,10 +134,6 @@ const faqs = [
     a: "Up to about 20 days on a charge in typical use-far longer than most GPS pet trackers that need charging every few days.",
   },
   {
-    q: "How much does Furrever cost?",
-    a: "Pricing stays under ₹7,000. Final launch pricing is still being set; pre-booking amounts are fully refundable until we ship.",
-  },
-  {
     q: "Is Furrever a medical device?",
     a: "No. Furrever is a wellness and activity monitor. Insights are informational-always talk to a licensed veterinarian for medical concerns.",
   },
@@ -184,23 +180,6 @@ const productJsonLd = {
       value: "Heart rate, respiration, temperature, motion",
     },
   ],
-  offers: {
-    "@type": "Offer",
-    url: `${siteUrl}/#prebook`,
-    priceCurrency: "INR",
-    price: "6999",
-    priceValidUntil: "2027-12-31",
-    availability: "https://schema.org/PreOrder",
-    itemCondition: "https://schema.org/NewCondition",
-    seller: { "@id": `${siteUrl}/#organization` },
-    shippingDetails: {
-      "@type": "OfferShippingDetails",
-      shippingDestination: {
-        "@type": "DefinedRegion",
-        addressCountry: "IN",
-      },
-    },
-  },
 };
 
 const faqJsonLd = {
@@ -258,9 +237,6 @@ function Index() {
             </span>
           </a>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3 md:gap-5">
-            <p className="hidden text-xs text-white/70 sm:block">
-              Under <span className="text-white">₹7,000</span>
-            </p>
             <PrebookButton
               source="header"
               className="rounded-full border border-brand/70 px-3.5 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-white transition-colors hover:border-brand hover:bg-brand/10 sm:px-4 sm:text-[11px] md:px-6 md:py-2.5 md:text-[13px]"
@@ -538,9 +514,6 @@ function Index() {
           <h2 className="mt-4 font-display text-3xl sm:mt-5 sm:text-4xl md:text-5xl">
             Be a founding pet parent
           </h2>
-          <p className="mt-3 text-sm text-muted-foreground sm:text-base">
-            Final pricing is still being planned, and will stay under ₹7,000. Fully refundable.
-          </p>
           <div className="mt-6 flex justify-center sm:mt-8">
             <LaunchBadge />
           </div>

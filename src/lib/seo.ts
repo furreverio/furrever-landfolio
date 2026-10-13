@@ -7,7 +7,7 @@ export const ogImage = `${siteUrl}/og-image.jpg`;
 
 export const homeTitle = "Furrever Pet Collar - GPS, Heart Rate & Health | India";
 export const homeDescription =
-  "A collar that watches what pets can't say: live GPS, resting heart rate, temperature and real activity. Made in India. Founding price under ₹7,000.";
+  "A collar that watches what pets can't say: live GPS, resting heart rate, temperature and real activity. Made in India.";
 
 export const orgDescription =
   "Furrever builds screenless smart collars for dogs and cats-GPS, vitals and daily routines in one quiet pod, designed in Bengaluru by Locapaw Technologies.";

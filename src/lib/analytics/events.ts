@@ -178,7 +178,6 @@ export const legalDocsByPath: Record<string, string> = {
 };
 
 export function faqQuestionId(question: string): string {
-  if (question.includes("How much does Furrever cost")) return "pricing";
   if (question.includes("Is Furrever a medical device")) return "medical_device";
   return question
     .toLowerCase()

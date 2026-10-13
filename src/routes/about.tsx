@@ -135,7 +135,7 @@ function About() {
         <div className="mt-10 border-t border-border pt-8 sm:mt-12 sm:pt-10">
           <h2 className="font-display text-xl sm:text-2xl">Ready when you are</h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Join as a founding pet parent at the launch price. Fully refundable until we ship.
+            Join as a founding pet parent. Fully refundable until we ship.
           </p>
           <PrebookButton
             source="about"
