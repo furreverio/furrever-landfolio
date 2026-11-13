@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 
-const TARGET = Date.UTC(2026, 10, 1, 10, 0, 0);
-const COHORT = "01";
+const TARGET = Date.UTC(2026, 11, 1, 10, 0, 0);
 
 /** Inflated start for the intro fall animation. */
 const INTRO_FROM_SECONDS = 90 * 86400 + 23 * 3600 + 59 * 60 + 59;
@@ -63,7 +62,7 @@ export function LaunchBadge() {
     <p className="launch-badge">
       <span className="launch-badge__cohort">
         <span className="launch-badge__dot" aria-hidden />
-        Cohort {COHORT}
+        Next cohort
       </span>
       <span className="launch-badge__date">Starting {launchDay()}</span>
     </p>
