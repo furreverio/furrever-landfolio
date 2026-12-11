@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const TARGET = Date.UTC(2027, 1, 1, 10, 0, 0);
+const TARGET = Date.UTC(2027, 1, 2, 10, 0, 0);
 
 /** Inflated start for the intro fall animation. */
 const INTRO_FROM_SECONDS = 90 * 86400 + 23 * 3600 + 59 * 60 + 59;
@@ -8,6 +8,15 @@ const INTRO_MS = 2800;
 
 function pad(n: number) {
   return String(Math.max(0, n)).padStart(2, "0");
+}
+
+function ordinal(day: number) {
+  const j = day % 10;
+  const k = day % 100;
+  if (j === 1 && k !== 11) return `${day}st`;
+  if (j === 2 && k !== 12) return `${day}nd`;
+  if (j === 3 && k !== 13) return `${day}rd`;
+  return `${day}th`;
 }
 
 function secondsUntilLaunch(now = Date.now()) {
@@ -29,6 +38,25 @@ function easeOutExpo(t: number) {
   return t >= 1 ? 1 : 1 - Math.pow(2, -10 * t);
 }
 
+function launchDay() {
+  const d = new Date(TARGET);
+  const months = [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+  ];
+  return `${ordinal(d.getUTCDate())} ${months[d.getUTCMonth()]}`;
+}
+
 export function LaunchBadge() {
   return (
     <p className="launch-badge">
@@ -36,7 +64,7 @@ export function LaunchBadge() {
         <span className="launch-badge__dot" aria-hidden />
         Next cohort
       </span>
-      <span className="launch-badge__date">Starting first week of February</span>
+      <span className="launch-badge__date">Starting {launchDay()}</span>
     </p>
   );
 }
